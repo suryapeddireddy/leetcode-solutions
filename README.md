@@ -4,14 +4,15 @@ Pushed automatically with [Prepton by PrepAce](https://prepace.in/learn).
 
 | Total | Easy | Medium | Hard |
 |---:|---:|---:|---:|
-| 3 | 2 | 1 | 0 |
+| 4 | 2 | 2 | 0 |
 
-## Array (2)
+## Array (3)
 
 | # | Problem | Difficulty | Languages |
 |---:|---|---|---|
 | 217 | [Contains Duplicate](0217-contains-duplicate/) | Easy | C++ |
 | 128 | [Longest Consecutive Sequence](0128-longest-consecutive-sequence/) | Medium | C++ |
+| 238 | [Product of Array Except Self](0238-product-of-array-except-self/) | Medium | C++ |
 
 ## Greedy (1)
 
@@ -32,6 +33,12 @@ Pushed automatically with [Prepton by PrepAce](https://prepace.in/learn).
 |---:|---|---|---|
 | 2591 | [Distribute Money to Maximum Children](2591-distribute-money-to-maximum-children/) | Easy | C++ |
 
+## Prefix Sum (1)
+
+| # | Problem | Difficulty | Languages |
+|---:|---|---|---|
+| 238 | [Product of Array Except Self](0238-product-of-array-except-self/) | Medium | C++ |
+
 ## Sorting (1)
 
 | # | Problem | Difficulty | Languages |
@@ -48,4 +55,4 @@ Pushed automatically with [Prepton by PrepAce](https://prepace.in/learn).
 
 Made with [Prepton by PrepAce](https://prepace.in). Please don't edit the hidden data block below: Prepton uses it to rebuild your stats.
 
-<!-- prepton:data:eyJ2IjoxLCJlbnRyaWVzIjp7ImRpc3RyaWJ1dGUtbW9uZXktdG8tbWF4aW11bS1jaGlsZHJlbiI6eyJpZCI6IjI1OTEiLCJzbHVnIjoiZGlzdHJpYnV0ZS1tb25leS10by1tYXhpbXVtLWNoaWxkcmVuIiwidGl0bGUiOiJEaXN0cmlidXRlIE1vbmV5IHRvIE1heGltdW0gQ2hpbGRyZW4iLCJkaWZmaWN1bHR5IjoiRWFzeSIsInRvcGljcyI6WyJNYXRoIiwiR3JlZWR5Il0sImxhbmdzIjp7ImNwcCI6eyJmaWxlIjoiZGlzdHJpYnV0ZS1tb25leS10by1tYXhpbXVtLWNoaWxkcmVuLmNwcCIsInJ1bnRpbWUiOiIyIG1zIiwicnVudGltZVBjdCI6NTcuMDU4ODAwMDAwMDAwMDA1LCJtZW1vcnkiOiIxMCBNQiIsIm1lbW9yeVBjdCI6MzUuMjk0MSwiYXQiOjE3OTc2MTE3OTEsInNpZCI6IjIyMTk5NjI5ODQifX19LCJjb250YWlucy1kdXBsaWNhdGUiOnsiaWQiOiIyMTciLCJzbHVnIjoiY29udGFpbnMtZHVwbGljYXRlIiwidGl0bGUiOiJDb250YWlucyBEdXBsaWNhdGUiLCJkaWZmaWN1bHR5IjoiRWFzeSIsInRvcGljcyI6WyJBcnJheSIsIkhhc2ggVGFibGUiLCJTb3J0aW5nIl0sImxhbmdzIjp7ImNwcCI6eyJmaWxlIjoiY29udGFpbnMtZHVwbGljYXRlLmNwcCIsInJ1bnRpbWUiOiIyNyBtcyIsInJ1bnRpbWVQY3QiOjg3LjI4ODMsIm1lbW9yeSI6IjgzLjQgTUIiLCJtZW1vcnlQY3QiOjk1LjAwMDMwMDAwMDAwMDAyLCJhdCI6MTc5NzY1NDA0MCwic2lkIjoiMjIyMDE4MzUxOCJ9fX0sImxvbmdlc3QtY29uc2VjdXRpdmUtc2VxdWVuY2UiOnsiaWQiOiIxMjgiLCJzbHVnIjoibG9uZ2VzdC1jb25zZWN1dGl2ZS1zZXF1ZW5jZSIsInRpdGxlIjoiTG9uZ2VzdCBDb25zZWN1dGl2ZSBTZXF1ZW5jZSIsImRpZmZpY3VsdHkiOiJNZWRpdW0iLCJ0b3BpY3MiOlsiQXJyYXkiLCJIYXNoIFRhYmxlIiwiVW5pb24tRmluZCJdLCJsYW5ncyI6eyJjcHAiOnsiZmlsZSI6Imxvbmdlc3QtY29uc2VjdXRpdmUtc2VxdWVuY2UuY3BwIiwicnVudGltZSI6Ijk3IG1zIiwicnVudGltZVBjdCI6MzAuNjIyNjAwMDAwMDAwMTksIm1lbW9yeSI6Ijg4LjYgTUIiLCJtZW1vcnlQY3QiOjgyLjAxOTcwMDAwMDAwMDI3LCJhdCI6MTc5NzY1NjQ2MCwic2lkIjoiMjIyMDIwNjUyNiJ9fX19fQ==:end -->
+<!-- prepton:data:eyJ2IjoxLCJlbnRyaWVzIjp7ImRpc3RyaWJ1dGUtbW9uZXktdG8tbWF4aW11bS1jaGlsZHJlbiI6eyJpZCI6IjI1OTEiLCJzbHVnIjoiZGlzdHJpYnV0ZS1tb25leS10by1tYXhpbXVtLWNoaWxkcmVuIiwidGl0bGUiOiJEaXN0cmlidXRlIE1vbmV5IHRvIE1heGltdW0gQ2hpbGRyZW4iLCJkaWZmaWN1bHR5IjoiRWFzeSIsInRvcGljcyI6WyJNYXRoIiwiR3JlZWR5Il0sImxhbmdzIjp7ImNwcCI6eyJmaWxlIjoiZGlzdHJpYnV0ZS1tb25leS10by1tYXhpbXVtLWNoaWxkcmVuLmNwcCIsInJ1bnRpbWUiOiIyIG1zIiwicnVudGltZVBjdCI6NTcuMDU4ODAwMDAwMDAwMDA1LCJtZW1vcnkiOiIxMCBNQiIsIm1lbW9yeVBjdCI6MzUuMjk0MSwiYXQiOjE3OTc2MTE3OTEsInNpZCI6IjIyMTk5NjI5ODQifX19LCJjb250YWlucy1kdXBsaWNhdGUiOnsiaWQiOiIyMTciLCJzbHVnIjoiY29udGFpbnMtZHVwbGljYXRlIiwidGl0bGUiOiJDb250YWlucyBEdXBsaWNhdGUiLCJkaWZmaWN1bHR5IjoiRWFzeSIsInRvcGljcyI6WyJBcnJheSIsIkhhc2ggVGFibGUiLCJTb3J0aW5nIl0sImxhbmdzIjp7ImNwcCI6eyJmaWxlIjoiY29udGFpbnMtZHVwbGljYXRlLmNwcCIsInJ1bnRpbWUiOiIyNyBtcyIsInJ1bnRpbWVQY3QiOjg3LjI4ODMsIm1lbW9yeSI6IjgzLjQgTUIiLCJtZW1vcnlQY3QiOjk1LjAwMDMwMDAwMDAwMDAyLCJhdCI6MTc5NzY1NDA0MCwic2lkIjoiMjIyMDE4MzUxOCJ9fX0sImxvbmdlc3QtY29uc2VjdXRpdmUtc2VxdWVuY2UiOnsiaWQiOiIxMjgiLCJzbHVnIjoibG9uZ2VzdC1jb25zZWN1dGl2ZS1zZXF1ZW5jZSIsInRpdGxlIjoiTG9uZ2VzdCBDb25zZWN1dGl2ZSBTZXF1ZW5jZSIsImRpZmZpY3VsdHkiOiJNZWRpdW0iLCJ0b3BpY3MiOlsiQXJyYXkiLCJIYXNoIFRhYmxlIiwiVW5pb24tRmluZCJdLCJsYW5ncyI6eyJjcHAiOnsiZmlsZSI6Imxvbmdlc3QtY29uc2VjdXRpdmUtc2VxdWVuY2UuY3BwIiwicnVudGltZSI6Ijk3IG1zIiwicnVudGltZVBjdCI6MzAuNjIyNjAwMDAwMDAwMTksIm1lbW9yeSI6Ijg4LjYgTUIiLCJtZW1vcnlQY3QiOjgyLjAxOTcwMDAwMDAwMDI3LCJhdCI6MTc5NzY1NjQ2MCwic2lkIjoiMjIyMDIwNjUyNiJ9fX0sInByb2R1Y3Qtb2YtYXJyYXktZXhjZXB0LXNlbGYiOnsiaWQiOiIyMzgiLCJzbHVnIjoicHJvZHVjdC1vZi1hcnJheS1leGNlcHQtc2VsZiIsInRpdGxlIjoiUHJvZHVjdCBvZiBBcnJheSBFeGNlcHQgU2VsZiIsImRpZmZpY3VsdHkiOiJNZWRpdW0iLCJ0b3BpY3MiOlsiQXJyYXkiLCJQcmVmaXggU3VtIl0sImxhbmdzIjp7ImNwcCI6eyJmaWxlIjoicHJvZHVjdC1vZi1hcnJheS1leGNlcHQtc2VsZi5jcHAiLCJydW50aW1lIjoiMSBtcyIsInJ1bnRpbWVQY3QiOjg4Ljc4OTgsIm1lbW9yeSI6IjQyLjMgTUIiLCJtZW1vcnlQY3QiOjguNjU1NzAwMDAwMDAwMDI4LCJhdCI6MTc5NzY3NDU2Mywic2lkIjoiMjIyMDM4ODQ2MSJ9fX19fQ==:end -->
