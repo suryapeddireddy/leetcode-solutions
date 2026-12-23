@@ -9,6 +9,6 @@
 
 | Language | Runtime | Memory | Solved | File |
 |---|---|---|---|---|
-| C++ | 0 ms (beats 100%) | 7.8 MB (beats 96.75%) | 2026-12-23 | [unique-paths.cpp](unique-paths.cpp) |
+| C++ | 0 ms (beats 100%) | 7.8 MB (beats 93.67%) | 2026-12-23 | [unique-paths.cpp](unique-paths.cpp) |
 
 Pushed with [Prepton by PrepAce](https://prepace.in/learn).
