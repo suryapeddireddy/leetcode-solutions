@@ -9,6 +9,6 @@
 
 | Language | Runtime | Memory | Solved | File |
 |---|---|---|---|---|
-| C++ |  |  | 2026-12-28 | [minimum-score-after-removals-on-a-tree.cpp](minimum-score-after-removals-on-a-tree.cpp) |
+| C++ | 339 ms (beats 28.43%) | 19.1 MB (beats 37.25%) | 2026-12-28 | [minimum-score-after-removals-on-a-tree.cpp](minimum-score-after-removals-on-a-tree.cpp) |
 
 Pushed with [Prepton by PrepAce](https://prepace.in/learn).
