@@ -9,6 +9,6 @@
 
 | Language | Runtime | Memory | Solved | File |
 |---|---|---|---|---|
-| C++ | 18 ms (beats 71.34%) | 277.5 MB (beats 75.61%) | 2026-12-28 | [minimum-lights-to-illuminate-a-road.cpp](minimum-lights-to-illuminate-a-road.cpp) |
+| C++ | 23 ms (beats 50%) | 277.8 MB (beats 52.44%) | 2026-12-28 | [minimum-lights-to-illuminate-a-road.cpp](minimum-lights-to-illuminate-a-road.cpp) |
 
 Pushed with [Prepton by PrepAce](https://prepace.in/learn).
