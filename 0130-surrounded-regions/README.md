@@ -9,6 +9,6 @@
 
 | Language | Runtime | Memory | Solved | File |
 |---|---|---|---|---|
-| C++ | 16 ms (beats 5.11%) | 11.4 MB (beats 100%) | 2023-04-10 | [surrounded-regions.cpp](surrounded-regions.cpp) |
+| C++ | 4 ms (beats 12.12%) | 15.5 MB (beats 12.88%) | 2026-12-28 | [surrounded-regions.cpp](surrounded-regions.cpp) |
 
 Pushed with [Prepton by PrepAce](https://prepace.in/learn).
